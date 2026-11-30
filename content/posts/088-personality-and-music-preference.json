@@ -1,0 +1,25 @@
+{
+ "key": "post-personality-and-music-preference",
+ "type": "post",
+ "order": 88,
+ "title": "음악 취향과 성격 — STOMP·MUSIC 모델 연구로 본 관련과 그 작은 크기",
+ "slug": "personality-and-music-preference",
+ "status": "publish",
+ "excerpt": "음악 취향은 장르보다 '차원'으로 묶입니다. STOMP 4차원과 MUSIC 5요인, 각성·정서가·깊이 속성 연구를 정리하고, 개방성과의 관련이 가장 크지만 메타분석에서 30개 상관 중 6개만 |r| ≥ .1이었다는 점까지 계산 예시로 풀었습니다.",
+ "meta_description": "음악 취향과 Big Five 성격의 관계를 연구로 정리했습니다. Rentfrow·Gosling의 STOMP 4차원, MUSIC 5요인 모델, 음악 속성(각성·정서가·깊이), 공감하기·체계화하기와 음악, 메타분석이 보여 준 작은 효과 크기, 내 취향 해석 예시까지.",
+ "categories": [
+  {
+   "name": "성격 심리",
+   "slug": "psychology"
+  }
+ ],
+ "tags": [
+  "음악 취향",
+  "개방성",
+  "외향성",
+  "공감",
+  "Big Five"
+ ],
+ "comment_status": "closed",
+ "not_before": "2026-12-05"
+}

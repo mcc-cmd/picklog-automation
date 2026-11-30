@@ -1,0 +1,25 @@
+{
+ "key": "post-big-five-and-humor",
+ "type": "post",
+ "order": 81,
+ "title": "유머 스타일과 성격 — 친화적·공격적·자기 패배적 유머와 Big Five 메타분석",
+ "slug": "big-five-and-humor",
+ "status": "publish",
+ "excerpt": "친화적 유머는 외향성(r=.42), 공격적 유머는 낮은 친화성(r=−.33), 자기 패배적 유머는 높은 신경성(r=.23)과 가장 뚜렷하게 관련되었습니다. 유머 스타일 네 가지, 두 메타분석, 쌍둥이 연구와 정신건강 연구, 상황별 반응 예시를 정리했습니다.",
+ "meta_description": "유머 스타일 질문지(HSQ)의 네 가지 유머와 Big Five 성격의 관계를 15개 연구·24개 연구 메타분석으로 정리했습니다. 상관의 설명량과 BESD 계산, 유전율 연구, 정신건강과의 관련, 회의 실수 상황 예시까지.",
+ "categories": [
+  {
+   "name": "성격 심리",
+   "slug": "psychology"
+  }
+ ],
+ "tags": [
+  "유머",
+  "유머 스타일",
+  "외향성",
+  "친화성",
+  "Big Five"
+ ],
+ "comment_status": "closed",
+ "not_before": "2026-12-02"
+}

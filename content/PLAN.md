@@ -63,23 +63,30 @@ Status: `live` = published on the site, `queued` = in content/posts waiting for 
 | 66 | jeolgi-24-and-wolju (24절기와 월주: 2027년 절입 시각표) | saju-guide | live |
 | 67 | big-five-across-cultures (문화권별 Big Five 평균 차이와 해석의 함정) | psychology | live |
 | 68 | cheoneul-gwiin (천을귀인·문창귀인 찾는 법과 실제 명식) | saju-guide | live |
-| 69 | big-five-and-academic-achievement (성격과 학업 성취 메타분석) | psychology | queued |
-| 70 | yangin-goegang-baekho (양인·괴강·백호: 일주로 보는 강한 신살) | saju-guide | queued |
-| 71 | emotional-intelligence-and-big-five (정서지능은 Big Five와 다를까) | psychology | queued |
+| 69 | big-five-and-academic-achievement (성격과 학업 성취 메타분석) | psychology | live |
+| 70 | yangin-goegang-baekho (양인·괴강·백호: 일주로 보는 강한 신살) | saju-guide | live |
+| 71 | emotional-intelligence-and-big-five (정서지능은 Big Five와 다를까) | psychology | live |
 | 72 | tojeong-bigyeol-principle (토정비결 작괘 원리와 2027년 계산 예시) | fortune | todo (deferred: 태세수·월건수·일진수 tables differ between sources; verify from a primary source before writing) |
-| 73 | personality-and-social-media (성격과 SNS 사용 연구) | psychology | queued |
-| 74 | wonjin-gwimun (원진살·귀문관살: 표와 실제 의미, 공포 마케팅 바로잡기) | saju-guide | queued |
-| 75 | big-five-and-leadership (성격과 리더십 출현·효과성 메타분석) | psychology | queued |
+| 73 | personality-and-social-media (성격과 SNS 사용 연구) | psychology | live |
+| 74 | wonjin-gwimun (원진살·귀문관살: 표와 실제 의미, 공포 마케팅 바로잡기) | saju-guide | live |
+| 75 | big-five-and-leadership (성격과 리더십 출현·효과성 메타분석) | psychology | live |
 | 76 | daeun-su-calculation (대운수 계산법: 순행·역행과 3일=1년 규칙 예시) | saju-guide | skipped (covered by 7 daeun-meaning: 3일=1년, 반올림, 3 worked examples) |
-| 77 | personality-and-money (성격과 소비·저축·재무 행동 연구) | psychology | queued |
-| 78 | sipseong-combinations (십성 조합 읽기: 재생관·관인상생·식신생재, 실제 명식) | saju-guide | queued |
+| 77 | personality-and-money (성격과 소비·저축·재무 행동 연구) | psychology | live |
+| 78 | sipseong-combinations (십성 조합 읽기: 재생관·관인상생·식신생재, 실제 명식) | saju-guide | live |
 | 79 | personality-and-loneliness (외로움과 성격 5요인 연구) | psychology | queued |
 | 80 | ohaeng-lucky-color-number (행운의 색·숫자: 오행 배속 원리와 속설 구분) | saju-guide | queued |
-| 81 | big-five-and-humor (유머 스타일과 성격 연구) | psychology | todo |
-| 82 | sibi-unseong-by-pillar (12운성을 기둥별로 읽기: 년·월·일·시 자리 의미, 실제 명식) | saju-guide | todo |
-| 83 | personality-and-sleep (수면 질과 Big Five 연구) | psychology | todo |
-| 84 | ilgan-gunghap-table (일간 궁합 10×10 표: 합·생·극 관계, 계산 예시) | saju-guide | todo |
-| 85 | personality-and-creativity (개방성과 창의성 연구) | psychology | todo |
+| 81 | big-five-and-humor (유머 스타일과 성격 연구) | psychology | queued |
+| 82 | sibi-unseong-by-pillar (12운성을 기둥별로 읽기: 년·월·일·시 자리 의미, 실제 명식) | saju-guide | queued |
+| 83 | personality-and-sleep (수면 질과 Big Five 연구) | psychology | queued |
+| 84 | ilgan-gunghap-table (일간 궁합 10×10 표: 합·생·극 관계, 계산 예시) | saju-guide | queued |
+| 85 | personality-and-creativity (개방성과 창의성 연구) | psychology | queued |
+| 86 | personality-and-empathy (공감과 성격 5요인: 정서적·인지적 공감) | psychology | queued |
+| 87 | taewon-myeonggung (태원·명궁 계산법과 학파 차이) | saju-guide | queued |
+| 88 | personality-and-music-preference (음악 취향과 성격: STOMP·MUSIC 모델) | psychology | queued |
+| 89 | big-five-and-motivation (성격과 동기·목표 추구 연구) | psychology | todo |
+| 90 | siju-meaning (시주 읽는 법: 시간·시지 십성과 자리 의미, 실제 명식) | saju-guide | todo |
+| 91 | personality-and-anger (분노·적대감과 성격 5요인 연구) | psychology | todo |
+| 92 | wolryeong-dangryeong (월령과 사령: 월지 지장간 분일표와 읽는 법) | saju-guide | todo |
 
 After approval: 60 ilju pages (2–3 per day), per-test landing pages, Coupang links (settings only).
 
@@ -109,3 +116,5 @@ Next: 17–28 are written (2027 띠별, gate opens 2026-11-15); keep 29–33 dri
 2026-11-23: 61 posts live (1–28, 29–59, 62–63; plugin 2.7.4, adsense_client set, no ERROR/WAITING since 11-19). Published since 11-19: 27–28 (2027 개·돼지띠), 57, 58, 59, 62, 63. Queue was 6 (64–69). Wrote 70, 71, 73, 74 (2,650–3,030 Hangul; 70/74 computed with saju-core.js — 양인 from the 12운성 제왕 function, 괴강/백호/원진/귀문 frequencies over 21,915 days with uniform hour; 71/73 cited, key numbers checked against the papers' abstracts). 72 (토정비결) deferred until the 작괘 tables are verified from a primary source. not_before 70/71→11-28, 73→11-29, 74→11-30. Queue now 10 (lasts to ~11-30). Added backlog 78–81. Next run: write 72 (if verified) or 75+ in order. 61 live posts → AdSense re-application is due once Search Console shows them indexed.
 
 2026-11-26: 66 posts live (1–59, 62–68; plugin 2.7.4, adsense_client set). Published since 11-23: 64 격국 기초, 65 자존감, 66 24절기와 월주, 67 문화권별 Big Five, 68 천을귀인. Logs since 11-22: no WAITING; one transient ERROR on 11-23 02:07 UTC (GitHub tarball 500 → publisher fell back to the deployed copy, next run fine). Queue was 5 (69–71, 73–74). Skipped 76 as a duplicate of 7. Wrote 75, 77, 78, 79, 80 (2,590–2,770 Hangul; 78/80 computed with saju-core.js over 21,915 days — combination frequencies and lucky-color method agreement; 75/77/79 cited, key numbers checked against abstracts: Judge 2002 overall r, Grijalva 2015 ρ, Buecker 2020 r). not_before 75→11-27, 77→11-29, 78→11-30, 79/80→12-01. Queue now 10 (lasts to ~12-01). Added backlog 82–85. Next run: write 72 (if verified) or 81+ in order. 66 live posts → AdSense re-application is due now if Search Console shows the posts indexed.
+
+2026-11-30: 74 posts live (1–59, 62–71, 73–75, 77–78; plugin 2.7.4, adsense_client set). Published since 11-26: 69 학업 성취, 70 양인·괴강·백호, 71 정서지능, 73 SNS, 74 원진·귀문, 75 리더십, 77 재무 행동, 78 십성 조합. Logs since 11-26: no ERROR/WAITING. Queue was 2 (79–80, 12-01). Wrote 81–88 (2,960–3,330 Hangul; 82/84/87 computed with saju-core.js — 봉법/거법 mismatch and 일지 12운성 distribution over 21,915 days, 10×10 일간 relation matrix and pair frequencies, 태원 = month pillar 9 months earlier checked vs 280-day rule (80.1%), 명궁 14/26 rule checked against the counting method for all 144 month×hour cases; 81/83/85/86/88 cited, numbers checked against abstracts/full texts). not_before 81/82→12-02, 83/84→12-03, 85/86→12-04, 87/88→12-05. Queue now 10 (lasts to ~12-05). Added backlog 89–92. Next run: write 72 (if verified) or 89+ in order. 74 live posts → AdSense re-application is overdue if Search Console shows them indexed.

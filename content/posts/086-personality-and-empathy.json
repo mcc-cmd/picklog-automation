@@ -1,0 +1,25 @@
+{
+ "key": "post-personality-and-empathy",
+ "type": "post",
+ "order": 86,
+ "title": "공감과 성격 5요인 — 정서적 공감·인지적 공감은 친화성·신경성과 어떻게 다를까",
+ "slug": "personality-and-empathy",
+ "status": "publish",
+ "excerpt": "공감은 하나가 아닙니다. 대인관계 반응성 척도(IRI)의 네 하위 척도와 4개국 896명 연구로 보면, 공감적 관심·관점 수용은 친화성(r≈.33~.35)과, 개인적 고통은 신경성(r=.55)과 가장 크게 관련되었습니다. 해석 예시와 함께 정리했습니다.",
+ "meta_description": "공감과 Big Five 성격의 관계를 연구로 정리했습니다. 정서적 공감과 인지적 공감의 차이, IRI 네 하위 척도, 4개국 연구의 상관과 설명량, 친화성과 돕기 행동 실험, 신경성과 개인적 고통, 자기 점수 해석 예시까지.",
+ "categories": [
+  {
+   "name": "성격 심리",
+   "slug": "psychology"
+  }
+ ],
+ "tags": [
+  "공감",
+  "친화성",
+  "신경성",
+  "인간관계",
+  "Big Five"
+ ],
+ "comment_status": "closed",
+ "not_before": "2026-12-04"
+}

@@ -1,0 +1,25 @@
+{
+ "key": "post-personality-and-sleep",
+ "type": "post",
+ "order": 83,
+ "title": "성격과 수면의 질 — 신경성·성실성은 잠에 어떤 영향을 줄까 (2만 2천 명 추적 연구)",
+ "slug": "personality-and-sleep",
+ "status": "publish",
+ "excerpt": "높은 신경성은 나쁜 수면과, 외향성은 좋은 수면과 관련되었고 성실성은 주로 수면 습관을 통해 작용했습니다. 대학생 436명, 호주·핀란드 코호트, 4~10년 추적한 2만 2천여 명 연구와 수면 효율 계산 예시를 정리했습니다.",
+ "meta_description": "수면의 질·수면 시간·불면과 Big Five 성격의 관계를 연구로 정리했습니다. PSQI 읽는 법, 신경성(r=.40)과 성실성의 역할, 4~10년 종단 연구, 불면 리뷰, 수면 일기로 수면 효율 계산하는 예시까지.",
+ "categories": [
+  {
+   "name": "성격 심리",
+   "slug": "psychology"
+  }
+ ],
+ "tags": [
+  "수면",
+  "불면",
+  "신경성",
+  "성실성",
+  "Big Five"
+ ],
+ "comment_status": "closed",
+ "not_before": "2026-12-03"
+}

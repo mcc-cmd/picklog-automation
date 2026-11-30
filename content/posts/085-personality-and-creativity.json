@@ -1,0 +1,25 @@
+{
+ "key": "post-personality-and-creativity",
+ "type": "post",
+ "order": 85,
+ "title": "개방성과 창의성 — 과학자·예술가 메타분석과 확산적 사고 vs 창의적 성취",
+ "slug": "personality-and-creativity",
+ "status": "publish",
+ "excerpt": "창의적인 사람은 개방성이 높지만, 경험 개방은 예술 성취를, 지성은 과학 성취를 예측했습니다. 과학자와 예술가에서 방향이 반대인 성실성, 확산적 사고 점수와 실제 성취의 작은 상관(r=.216), 대체 용도 과제 채점 예시까지 정리했습니다.",
+ "meta_description": "개방성과 창의성의 관계를 Feist(1998) 메타분석, Kaufman 외(2016) 연구, Kim(2008) 메타분석으로 정리했습니다. 창의성 측정 방식의 차이, 대체 용도 과제 채점 예시, 성격별 창의적 작업 팁까지.",
+ "categories": [
+  {
+   "name": "성격 심리",
+   "slug": "psychology"
+  }
+ ],
+ "tags": [
+  "창의성",
+  "개방성",
+  "확산적 사고",
+  "성실성",
+  "Big Five"
+ ],
+ "comment_status": "closed",
+ "not_before": "2026-12-04"
+}
