@@ -8,7 +8,7 @@ Everything committed to `main` reaches the live site automatically:
   and commit `dist/`. The publisher calls `/picklog/v1/self-update` when `dist/plugin.json` is newer than the site.
 - `content/pages/*.json + .html` — pages, kept in sync on every run (keys are stable; never rename a key).
 - `content/posts/*.json + .html` — posts. Existing posts sync immediately; NEW posts are drip-published
-  (`DAILY_POST_LIMIT`, default 2 per KST day, only between `PUBLISH_HOURS` 8–21 KST) in `order`.
+  (`DAILY_POST_LIMIT`, default 2 per KST day, and since 2026-12-08 `WEEKLY_POST_LIMIT`, default 2 per rolling 7 days, after the 3rd AdSense rejection; only between `PUBLISH_HOURS` 8–21 KST) in `order`.
 - `content/site.json` — categories, menus (Astra locations: primary, mobile_menu, footer_menu), plugin options,
   front page, old post IDs to keep private. Applied only when the file changes.
 - `publisher/run.py` — downloads the latest `main` tarball from GitHub at the start of every run (so content commits need no redeploy; publisher CODE changes do need `trigger_deploy`), runs hourly (minute 7, UTC schedule) as the Render cron job `picklog-publisher`, id `crn-dbco09lg1s2s73durj3g` (workspace `tea-d0c65fbuibrs73drugg0`).

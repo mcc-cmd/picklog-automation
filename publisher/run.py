@@ -7,7 +7,7 @@ Runs as a Render cron job. Every run is idempotent:
   4. posts        content/posts/*.json (+ .html)  — updated immediately; NEW posts limited per KST day
   5. prints a compact state snapshot (read back through Render logs)
 
-Environment: WP_URL, WP_USER, WP_APP_PASSWORD, DAILY_POST_LIMIT (default 2), DRY_RUN (0/1)
+Environment: WP_URL, WP_USER, WP_APP_PASSWORD, DAILY_POST_LIMIT (default 2), WEEKLY_POST_LIMIT (default 2), DRY_RUN (0/1)
 """
 import datetime as dt
 import glob
@@ -46,6 +46,7 @@ def fetch_latest_content():
 WP_URL = os.environ.get("WP_URL", "https://picklog.kr").rstrip("/")
 AUTH = (os.environ.get("WP_USER", ""), os.environ.get("WP_APP_PASSWORD", "").replace(" ", ""))
 LIMIT = int(os.environ.get("DAILY_POST_LIMIT", "2"))
+WEEK_LIMIT = int(os.environ.get("WEEKLY_POST_LIMIT", "2"))  # 2026-12-08: AdSense 3rd rejection (low value) -> max 2 new posts per rolling 7 days
 HOURS = os.environ.get("PUBLISH_HOURS", "8-21")  # KST hours in which NEW posts may go out
 DRY = os.environ.get("DRY_RUN", "0") == "1"
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -217,7 +218,9 @@ def run(state):
     # 4. posts — new ones are drip-published (DAILY_POST_LIMIT per KST day)
     today = dt.datetime.now(KST).date()
     published_today = sum(1 for i in state["items"] if i["key"] and i["type"] == "post" and i["status"] == "publish" and i["date"][:10] == today.isoformat())
-    budget = max(0, LIMIT - published_today)
+    week_from = (today - dt.timedelta(days=6)).isoformat()
+    published_week = sum(1 for i in state["items"] if i["key"] and i["type"] == "post" and i["status"] == "publish" and i["date"][:10] >= week_from)
+    budget = max(0, min(LIMIT - published_today, WEEK_LIMIT - published_week))
     h0, h1 = (int(x) for x in HOURS.split("-"))
     if not (h0 <= dt.datetime.now(KST).hour <= h1):
         budget = 0
@@ -232,7 +235,7 @@ def run(state):
         resolve(item, live, managed_slugs)
         if upsert(item):
             recorded[item["key"]] = item["hash"]; budget -= 1
-    log(f"posts: published_today={published_today} remaining_budget={budget} waiting_in_queue={waiting}")
+    log(f"posts: published_today={published_today} published_7d={published_week} remaining_budget={budget} waiting_in_queue={waiting}")
     STATS["waiting"] = waiting
 
     # 5. re-sync anything whose content or resolved links changed
