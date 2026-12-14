@@ -87,7 +87,7 @@ Status: `live` = published on the site, `queued` = in content/posts waiting for 
 | 89b | big-five-and-motivation (성격과 동기·목표 추구 연구) | psychology | todo |
 | 90 | siju-meaning (시주 읽는 법: 시간·시지 십성과 자리 의미, 실제 명식) | saju-guide | todo |
 | 91 | personality-and-anger (분노·적대감과 성격 5요인 연구) | psychology | todo |
-| 92 | wolryeong-dangryeong (월령과 사령: 월지 지장간 분일표와 읽는 법) | saju-guide | todo |
+| 92 | wolryeong-dangryeong (월령과 사령: 월지 지장간 분일표와 읽는 법) | saju-guide | queued (written 2026-12-14 as order 90, file 090-wolryeong-dangryeong) |
 
 After approval: 60 ilju pages (2–3 per day), per-test landing pages, Coupang links (settings only).
 
@@ -121,3 +121,5 @@ Next: 17–28 are written (2027 띠별, gate opens 2026-11-15); keep 29–33 dri
 2026-11-30: 74 posts live (1–59, 62–71, 73–75, 77–78; plugin 2.7.4, adsense_client set). Published since 11-26: 69 학업 성취, 70 양인·괴강·백호, 71 정서지능, 73 SNS, 74 원진·귀문, 75 리더십, 77 재무 행동, 78 십성 조합. Logs since 11-26: no ERROR/WAITING. Queue was 2 (79–80, 12-01). Wrote 81–88 (2,960–3,330 Hangul; 82/84/87 computed with saju-core.js — 봉법/거법 mismatch and 일지 12운성 distribution over 21,915 days, 10×10 일간 relation matrix and pair frequencies, 태원 = month pillar 9 months earlier checked vs 280-day rule (80.1%), 명궁 14/26 rule checked against the counting method for all 144 month×hour cases; 81/83/85/86/88 cited, numbers checked against abstracts/full texts). not_before 81/82→12-02, 83/84→12-03, 85/86→12-04, 87/88→12-05. Queue now 10 (lasts to ~12-05). Added backlog 89–92. Next run: write 72 (if verified) or 89+ in order. 74 live posts → AdSense re-application is overdue if Search Console shows them indexed.
 
 2026-12-10: AdSense 3rd rejection (12-08, low value) → owner: 2 new posts/week (Mon·Thu, WEEKLY_POST_LIMIT), re-apply ~12-29, quality over quantity. Wrote 89 same-saju-twins (order 89, 3,600+ Hangul) in a new question-led structure (no repeated 'N일 빈도' template): 518,400 combination table, 1901–2048 chart occurrence count computed with saju-core.js at 20-min steps (447,179 distinct; repeats only at 60/120-year gaps; 1966–2025 263,523 ≈ one per 2-hour slot), twin-interval simulation (200,000 samples, ≈ gap/120), male/female twin daeun example, misconceptions; cited 통계청 2024 출생통계 and Vukasović & Bratko 2015. Next run: write one more post in the same question-led style (89b/90+), not more than 2/week.
+
+2026-12-14: Wrote wolryeong-dangryeong (backlog 92; order 90, file 090, 4,000 Hangul) in the question-led style: "same month pillar, different 사령 — why?". 분일표 (most common 월률분야 values; matches the engine's 지장간 order), 2027 12-month 사령 change times from solar-terms.json (month length 29.46–31.44 days 1899–2051; remainder assigned to 정기), 1995 무인월 three-chart comparison computed with saju-core.js, 262,980-chart stats (여기 28.5 / 중기 13.4 / 정기 58.1%, 사령 투출 29.3%, 정기 투출 31.0% = same as post 64), 4 misconceptions. Next run: 89b big-five-and-motivation or 91 personality-and-anger (psychology, to alternate), max 2/week.
