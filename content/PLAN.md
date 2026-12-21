@@ -85,7 +85,7 @@ Status: `live` = published on the site, `queued` = in content/posts waiting for 
 | 88 | personality-and-music-preference (음악 취향과 성격: STOMP·MUSIC 모델) | psychology | queued |
 | 89 | same-saju-twins (나와 사주가 같은 사람은 몇 명? 쌍둥이 사주, 518,400가지 명식 계산) | saju-guide | queued |
 | 89b | big-five-and-motivation (성격과 동기·목표 추구 연구) | psychology | todo |
-| 90 | siju-meaning (시주 읽는 법: 시간·시지 십성과 자리 의미, 실제 명식) | saju-guide | todo |
+| 90 | siju-meaning (시주 읽는 법: 시간·시지 십성과 자리 의미, 실제 명식) | saju-guide | queued (written 2026-12-21 as order 92, file 092-siju-meaning) |
 | 91 | personality-and-anger (욱하는 성격, 화는 풀어야 풀릴까? 참기·터뜨리기·식히기) | psychology | queued (written 2026-12-17 as order 91, file 091-personality-and-anger) |
 | 92 | wolryeong-dangryeong (월령과 사령: 월지 지장간 분일표와 읽는 법) | saju-guide | queued (written 2026-12-14 as order 90, file 090-wolryeong-dangryeong) |
 
@@ -125,3 +125,5 @@ Next: 17–28 are written (2027 띠별, gate opens 2026-11-15); keep 29–33 dri
 2026-12-14: Wrote wolryeong-dangryeong (backlog 92; order 90, file 090, 4,000 Hangul) in the question-led style: "same month pillar, different 사령 — why?". 분일표 (most common 월률분야 values; matches the engine's 지장간 order), 2027 12-month 사령 change times from solar-terms.json (month length 29.46–31.44 days 1899–2051; remainder assigned to 정기), 1995 무인월 three-chart comparison computed with saju-core.js, 262,980-chart stats (여기 28.5 / 중기 13.4 / 정기 58.1%, 사령 투출 29.3%, 정기 투출 31.0% = same as post 64), 4 misconceptions. Next run: 89b big-five-and-motivation or 91 personality-and-anger (psychology, to alternate), max 2/week.
 
 2026-12-17: Wrote personality-and-anger (backlog 91; order 91, file 091, 3,900+ Hangul) in the question-led style: "참을까, 풀까?" → 식히기. Own calculations: predicted trait anger for 4 신경성×친화성 combinations reconstructed from Ode et al. 2008 simple slopes (N- and A-slopes give the same interaction term, checked), two respondents with the same 정서 안정성 40점 scored with the ipip.js rule (the 20-item form has no "쉽게 짜증이 난다" item), effect sizes converted to probability of superiority. Cited Pease & Lewis 2015, Ode 2008, Bushman 2002, Kjærvik & Bushman 2024, Gross & John 2003. Next run: 90 siju-meaning (saju, to alternate) or 89b, max 2/week.
+
+2026-12-21: Wrote siju-meaning (backlog 90; order 92, file 092, 3,500+ Hangul) in the question-led style: "시주에 자식운이 없다는데 정말?". Own calculations: exhaustive 10 일간 × 12 시진 = 120 hour pillars from saju-core.js (식상 in 시주 42/120, 관성 45/120, per-일간 시진 table), 262,980-chart check (no 식상 in 시주 65.0% / in 8 glyphs 22.3% / incl. 지장간 4.9%), 1988-11-16 three-person comparison with the same 3 pillars and same 대운. Cited 2020 인구주택총조사 표 4 (50대 기혼여성 무자녀 4.9%) and NCHS Data Brief 200. Live log 12-21: no ERROR lines, published_7d=2, waiting_in_queue=11 before this post (8 띠별 021–028, then 89–91), so at 2/week order 92 goes live around late January, after the planned ~12-29 re-application. Next run: 89b big-five-and-motivation (psychology, to alternate), max 2/week.
