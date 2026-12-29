@@ -32,7 +32,8 @@
  "plugin": {
   "seo_meta": true,
   "adsense_client": "ca-pub-6450428460470087",
-  "adsense_head": false
+  "adsense_head": false,
+  "naver_verification": "28278a50bff3ab33833b7cffaa705a8e34be6176"
  },
  "hide_ids": [
   10,
