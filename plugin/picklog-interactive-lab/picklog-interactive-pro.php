@@ -2,7 +2,7 @@
 /**
  * Plugin Name: PICKLOG Interactive Lab
  * Description: IPIP 기반 심리테스트, 정밀 만세력 사주·운세, 사주 궁합. 숏코드: [picklog_interactive], [picklog_interactive test="love"], [picklog_fortune], [picklog_compatibility], [picklog_ipip50]
- * Version: 2.7.4
+ * Version: 2.7.5
  * Requires PHP: 7.4
  * Text Domain: picklog-interactive
  */
@@ -13,7 +13,7 @@ require_once __DIR__ . '/includes/rest.php';
 require_once __DIR__ . '/includes/updater.php';
 
 final class Picklog_Interactive_Lab {
-	const VERSION = '2.7.4';
+	const VERSION = '2.7.5';
 	/** 애드센스 게시자 ID(사이트 head 광고 코드와 같은 값). ads.txt에 씀. */
 	const ADS_PUB = 'pub-6450428460470087';
 	const SHORTCODES = ['picklog_interactive', 'picklog_personality', 'picklog_ipip50', 'picklog_fortune', 'picklog_saju', 'picklog_compatibility', 'picklog_ttibti', 'picklog_today_tti', 'picklog_game'];
@@ -37,6 +37,8 @@ final class Picklog_Interactive_Lab {
 		add_filter('comments_open', [__CLASS__, 'disable_comments'], 20, 2);
 		add_filter('pings_open', [__CLASS__, 'disable_comments'], 20, 2);
 		add_action('template_redirect', [__CLASS__, 'gone'], 1);
+		add_action('template_redirect', [__CLASS__, 'author_archive'], 0);
+		add_filter('wp_sitemaps_add_provider', [__CLASS__, 'no_user_sitemap'], 10, 2);
 		add_action('init', [__CLASS__, 'ads_txt'], 0);
 		add_filter('wp_robots', [__CLASS__, 'robots_thin']);
 		add_action('template_redirect', [__CLASS__, 'feed_noindex'], 0);
@@ -138,6 +140,16 @@ final class Picklog_Interactive_Lab {
 			. '<h1 style="font-size:22px">이 글은 정리되었어요</h1><p>PICKLOG는 이제 사주·운세와 성격 심리 콘텐츠만 다뤄요.</p>'
 			. '<p><a href="' . $home . 'big-five-test/">Big Five 성격검사</a> · <a href="' . $home . 'saju/">무료 사주 풀이</a> · <a href="' . $home . '">홈으로</a></p></body></html>';
 		exit;
+	}
+
+	/** 2026-12-29: 작성자 글 목록(/author/…)은 1인 사이트라 홈과 같은 얇은 페이지 → 소개 페이지로 영구 이동, 사이트맵에서도 뺌. */
+	static function author_archive() {
+		if (!is_author()) return;
+		wp_safe_redirect(home_url('/about/'), 301);
+		exit;
+	}
+	static function no_user_sitemap($provider, $name) {
+		return $name === 'users' ? false : $provider;
 	}
 
 	static function is_test_page($post_id = 0) {

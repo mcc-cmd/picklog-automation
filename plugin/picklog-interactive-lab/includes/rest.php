@@ -217,6 +217,18 @@ final class Picklog_Lab_REST {
 		if (!empty($site['permalink_structure']) && get_option('permalink_structure') !== $site['permalink_structure']) {
 			global $wp_rewrite; $wp_rewrite->set_permalink_structure(sanitize_text_field($site['permalink_structure'])); flush_rewrite_rules(); $done[] = 'permalink';
 		}
+		// 2026-12-29: 글 작성자에 워드프레스 로그인 아이디가 그대로 보이던 것 → 표시 이름·주소용 이름·소개를 site.json 값으로(로그인 아이디는 그대로)
+		if (!empty($site['author']) && is_array($site['author'])) {
+			$a = $site['author'];
+			$uids = get_users(['has_published_posts' => ['post'], 'fields' => 'ID']);
+			foreach ($uids as $uid) {
+				$u = ['ID' => (int) $uid];
+				if (!empty($a['display_name'])) { $u['display_name'] = sanitize_text_field($a['display_name']); $u['nickname'] = $u['display_name']; }
+				if (!empty($a['nicename'])) $u['user_nicename'] = sanitize_title($a['nicename']);
+				if (isset($a['description'])) $u['description'] = sanitize_textarea_field($a['description']);
+				if (!is_wp_error(wp_update_user($u))) $done[] = 'author:' . (int) $uid;
+			}
+		}
 		if (isset($d['hash'])) update_option('picklog_site_hash', sanitize_text_field($d['hash']), false);
 		return ['updated' => $done];
 	}
