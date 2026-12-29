@@ -13,6 +13,7 @@ final class Picklog_Lab_Settings {
 		'adsense_slot_result' => '',   // in-content slot id for test/fortune results (optional)
 		'google_verification' => '',   // Search Console HTML-tag token
 		'naver_verification' => '',    // 네이버 서치어드바이저 token
+		'daum_robots' => '',           // 다음 웹마스터도구 robots.txt 인증 줄(#DaumWebMasterTool:...)
 		'ga4_id' => '',                // G-XXXXXXX (optional)
 		'coupang_enabled' => false,
 		'coupang_links' => [],         // key => url (e.g. el-0 .. el-4, love, money, stress)
@@ -23,6 +24,7 @@ final class Picklog_Lab_Settings {
 		add_action('wp_head', [__CLASS__, 'head'], 1);
 		add_action('init', [__CLASS__, 'ads_txt'], 0);
 		add_action('admin_menu', [__CLASS__, 'admin_menu']);
+		add_filter('robots_txt', [__CLASS__, 'robots_txt'], 99, 2);
 	}
 
 	static function get() { return array_merge(self::DEFAULTS, (array) get_option(self::OPT, [])); }
@@ -38,6 +40,13 @@ final class Picklog_Lab_Settings {
 		if ($o['adsense_client'] && !preg_match('/^ca-pub-\d{10,20}$/', $o['adsense_client'])) $o['adsense_client'] = '';
 		update_option(self::OPT, $o, true);
 		return $o;
+	}
+
+	/** 2026-12-29: 다음 웹마스터도구 소유 확인 — robots.txt 맨 끝에 인증 줄 한 줄. */
+	static function robots_txt($out, $public) {
+		$l = trim((string) (self::get()['daum_robots'] ?? ''));
+		if ($l !== '' && strpos($l, '#DaumWebMasterTool:') === 0 && strpos($out, $l) === false) $out = rtrim($out) . "\n" . $l . "\n";
+		return $out;
 	}
 
 	static function seo_plugin_active() {
