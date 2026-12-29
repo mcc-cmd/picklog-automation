@@ -33,7 +33,8 @@
   "seo_meta": true,
   "adsense_client": "ca-pub-6450428460470087",
   "adsense_head": false,
-  "naver_verification": "28278a50bff3ab33833b7cffaa705a8e34be6176"
+  "naver_verification": "28278a50bff3ab33833b7cffaa705a8e34be6176",
+  "daum_robots": "#DaumWebMasterTool:cfd4f942388e666ca627baf9e6ca901fea1de500aaaf1032569085f5afb0c44a:i3Hu0ijEVrd9Rc8kwQ372g=="
  },
  "hide_ids": [
   10,
