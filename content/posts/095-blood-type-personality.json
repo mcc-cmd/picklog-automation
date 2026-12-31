@@ -1,0 +1,24 @@
+{
+ "key": "post-blood-type-personality",
+ "type": "post",
+ "order": 95,
+ "title": "A형은 소심하고 B형은 제멋대로? 혈액형 성격설, 한국·일본·대만 연구와 40만 명 모의실험으로 확인한 답",
+ "slug": "blood-type-personality",
+ "status": "publish",
+ "excerpt": "혈액형으로 성격을 알 수 있을까요? 성격 5요인으로 잰 한국·일본·대만 연구는 관련이 없다고 답합니다. 설명량 0.3%를 확률로 바꾼 표, 성격으로 혈액형을 맞히는 모의실험, '내 주변은 맞던데'가 우연으로 생기는 확률까지 계산했습니다.",
+ "meta_description": "A형은 소심, B형은 자기중심적이라는 혈액형 성격설은 사실일까요? Big Five 연구 결과, 효과 크기를 확률로 바꾼 계산표, 혈액형 맞히기 모의실험, 믿음이 검사 점수를 바꾸는 채점 예시와 흔한 오해 4가지를 정리했습니다.",
+ "categories": [
+  {
+   "name": "성격 심리",
+   "slug": "psychology"
+  }
+ ],
+ "tags": [
+  "혈액형",
+  "혈액형 성격",
+  "고정관념",
+  "정서 안정성",
+  "Big Five"
+ ],
+ "comment_status": "closed"
+}
